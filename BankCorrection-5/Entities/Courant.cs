@@ -32,6 +32,9 @@ internal class Courant : Compte
         }
     }
 
+    public decimal Taux => Solde > 0 ? 0.03m : 0.0975m;
+
+
     public static decimal operator +(Courant courantA, Courant courantB)
     {
         decimal soldeA = courantA.Solde > 0 ? courantA.Solde : 0;
@@ -46,6 +49,8 @@ internal class Courant : Compte
 
         return total + solde;
     }
+
+
 
     // override
     // Reprend la logique de ma méthode dans ma classe parent
@@ -68,4 +73,5 @@ internal class Courant : Compte
         // permet de chercher les propriétés ou méthodes de notre parents
         base.Retrait(montant);
     }
+
 }

@@ -4,4 +4,5 @@
   <Project Path="BankCorrection-3/BankCorrection-3.csproj" Id="b9b2b7d5-f96c-49d9-a85f-2e7f79ea9e27" />
   <Project Path="BankCorrection-4/BankCorrection-4.csproj" Id="48b0f16f-bae9-4fd7-9e4f-3a2d14b6523e" />
   <Project Path="BankCorrection-5/BankCorrection-5.csproj" />
+  <Project Path="BankCorrection-6/BankCorrection-6.csproj" Id="fb6cfc97-1d5e-4780-b920-32dd05a34b4f" />
 </Solution>

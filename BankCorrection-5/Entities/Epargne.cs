@@ -8,6 +8,8 @@ internal class Epargne : Compte
     // car il y'a le DateTime
     public DateTime? DernierRetrait { get; private set; }
 
+    public decimal Taux => 0.045m;
+
     public override void Retrait(decimal montant)
     {
         decimal result = Solde - montant;
@@ -17,10 +19,9 @@ internal class Epargne : Compte
             throw new Exception("Le résultat de votre retrait est inférieur à 0 ce qui est interdit");
         }
 
-        DernierRetrait = DateTime.UtcNow;
-
         base.Retrait(montant);
 
-    }
+        DernierRetrait = DateTime.UtcNow;
 
+    }
 }
